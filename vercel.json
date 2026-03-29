@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://docs.google.com/spreadsheets/d/1gS0ODAklJqmKwRntbBn9NBR0oy5-kgTECQrrPohKUK0",
+      "permanent": false
+    }
+  ]
+}
